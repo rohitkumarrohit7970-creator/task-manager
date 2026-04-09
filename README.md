@@ -53,15 +53,3 @@ npm run dev
 ```
 
 The frontend server will typically run on `http://localhost:5173`. Open this URL in your browser to view and interact with the Task Manager.
-
-## Assignment Overview
-
-This solution covers all core requirements:
-- React for component structure, state handling, and API integration.
-- Node.js/Express for API design, routing, validation, and JSON responses.
-- An intentionally small footprint prioritizing clean separation of concerns and correctness.
-
-**Bonus Items Implemented:**
-- Filter tasks by status (All, Active, Completed).
-- Edit an existing task title (Inline editing logic in `TaskItem`).
-- Persist tasks (Saved safely in the `tasks.json` file on the backend).
